@@ -3,7 +3,7 @@ title: "PythonとGTK4でローカル処理の極小観察ウィジェットを�
 emoji: "🔎"
 type: "tech"
 topics: ["python", "linux", "gtk4", "ubuntu", "cli"]
-published: false
+published: true
 ---
 
 ## はじめに：何を作ろうとしているか
