@@ -1,5 +1,5 @@
 ---
-title: "Waylandで小窓を右下固定しようとXWaylandに逃げ、NVIDIA環境でメモリが71→161 MiBへ逆戻りした話（開発記 #2）"
+title: "小窓の右下固定でメモリが倍増した話（常駐ウィジェット開発記 #2）【Wayland / NVIDIA】"
 emoji: "🪟"
 type: "tech"
 topics: ["linux", "wayland", "gtk4", "python", "ubuntu"]

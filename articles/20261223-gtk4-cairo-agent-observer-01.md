@@ -1,5 +1,5 @@
 ---
-title: "PythonとGTK4でローカル処理の極小観察ウィジェットを作り始めたら、270×44pxの小窓に205 MiB食われた話（開発記 #1）"
+title: "画面の隅でAIを見守る超軽量な小窓を作った（常駐ウィジェット開発記 #1）【Python / GTK 4】"
 emoji: "🔎"
 type: "tech"
 topics: ["python", "linux", "gtk4", "ubuntu", "cli"]
