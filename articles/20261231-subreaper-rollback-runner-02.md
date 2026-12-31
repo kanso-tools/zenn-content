@@ -4,7 +4,6 @@ emoji: "⚡"
 type: "tech"
 topics: ["python", "linux", "aiagent", "cli", "testing"]
 published: true
-published_at: "2026-12-31 08:00"
 ---
 
 ## はじめに
