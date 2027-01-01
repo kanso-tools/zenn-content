@@ -4,7 +4,6 @@ emoji: "⏰"
 type: "tech"
 topics: ["linux", "cron", "bash", "cli", "aiagent"]
 published: true
-published_at: "2027-01-01 08:00"
 ---
 
 ## はじめに
